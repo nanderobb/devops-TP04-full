@@ -1,0 +1,34 @@
+===== REPORTE DE RED =====
+Fecha: 2026-05-12
+
+>>> PING
+Host: github.com
+PING github.com (4.228.31.150) 56(84) bytes of data.
+64 bytes from 4.228.31.150 (4.228.31.150): icmp_seq=1 ttl=110 time=38.1 ms
+64 bytes from 4.228.31.150 (4.228.31.150): icmp_seq=2 ttl=110 time=43.1 ms
+
+--- github.com ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 38.092/40.584/43.076/2.492 ms
+
+Host: 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=115 time=14.6 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=115 time=6.68 ms
+
+--- 8.8.8.8 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1002ms
+rtt min/avg/max/mdev = 6.679/10.661/14.644/3.982 ms
+
+>>> DNS
+github.com ->
+4.228.31.150
+
+8.8.8.8 ->
+8.8.8.8
+
+>>> HTTP
+github.com ->
+200
+8.8.8.8 ->
+302

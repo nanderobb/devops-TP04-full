@@ -1,0 +1,43 @@
+================================================
+  REPORTE DE DIAGNÓSTICO DE RED — 2026-05-12_18-33-13
+================================================
+
+--- 1. INTERFACES DE RED ---
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    inet 127.0.0.1/8 scope host lo
+    inet 10.255.255.254/32 brd 10.255.255.254 scope global lo
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1480 qdisc mq state UP group default qlen 1000
+    inet 172.23.170.58/20 brd 172.23.175.255 scope global eth0
+
+--- 2. TABLA DE RUTAS ---
+default via 172.23.160.1 dev eth0 proto kernel 
+172.23.160.0/20 dev eth0 proto kernel scope link src 172.23.170.58 
+
+--- 3. CONFIGURACIÓN DNS ---
+nameserver 10.255.255.254
+search Home
+
+--- 4. CONECTIVIDAD (PING) ---
+  [OK]   google.com — alcanzable (latencia avg: 8.463ms)
+  [OK]   8.8.8.8 — alcanzable (latencia avg: 7.824ms)
+  [OK]   github.com — alcanzable (latencia avg: 38.748ms)
+
+--- 5. RESOLUCIÓN DNS ---
+  [OK]   google.com → 142.251.129.174
+  [OK]   8.8.8.8 — es una IP, no requiere DNS
+  [OK]   github.com → 4.228.31.150
+
+--- 6. SERVICIOS HTTP ---
+  [OK]   https://google.com → HTTP 301
+  [OK]   https://github.com → HTTP 200
+
+--- 7. PUERTOS LOCALES EN ESCUCHA ---
+LISTEN 0      1000   10.255.255.254:53        0.0.0.0:*          
+LISTEN 0      4096    127.0.0.53%lo:53        0.0.0.0:*          
+
+------------------------------------------------
+RESUMEN: 8 OK  |  0
+0 WARN  |  0
+0 FAIL
+Reporte guardado en: /home/nanderobb/devops-TP04/reports/red_2026-05-12_18-33-13.txt
+------------------------------------------------
